@@ -4,16 +4,18 @@ An end-to-end data engineering pipeline that automates the collection, transform
 
 This project integrates the Spotify Web API with external music datasets to build a centralized PostgreSQL database for querying and analyzing music trends. The pipeline is orchestrated using Apache Airflow, containerized with Docker, and exposed through a Flask API for downstream analytics.
 
-### To run this project yourself, follow the directions listed out in the Documentation.pdf file in the repo!
+## To run this project yourself, follow the directions listed out in the Documentation.pdf file in the repo!
 
 ---
 
-Pipeline Architecture:
+### Pipeline Architecture:
+
 <img width="1536" height="1024" alt="Final Project Architecture Pipeline" src="https://github.com/user-attachments/assets/e708a682-4d02-41a3-89bf-4da0aa7672c3" />
 
 ---
 
-Database Entity Relationship Diagram (ERD):
+### Database Entity Relationship Diagram (ERD):
+
 <img width="1384" height="1312" alt="image" src="https://github.com/user-attachments/assets/f322167b-a988-4172-b5c0-18cf52102c1c" />
 
 ---
