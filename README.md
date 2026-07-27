@@ -6,6 +6,16 @@ This project integrates the Spotify Web API with external music datasets to buil
 
 ---
 
+Pipeline Architecture:
+<img width="1536" height="1024" alt="Final Project Architecture Pipeline" src="https://github.com/user-attachments/assets/e708a682-4d02-41a3-89bf-4da0aa7672c3" />
+
+---
+
+Database Entity Relationship Diagram (ERD):
+<img width="1384" height="1312" alt="image" src="https://github.com/user-attachments/assets/f322167b-a988-4172-b5c0-18cf52102c1c" />
+
+---
+
 ## Overview
 
 The pipeline performs the complete ETL workflow:
