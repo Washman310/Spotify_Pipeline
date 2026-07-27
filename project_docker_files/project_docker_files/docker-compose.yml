@@ -1,0 +1,33 @@
+version: '3'
+services:
+  postgres:
+    image: postgres:16.3
+    environment:
+      POSTGRES_USER: jhu
+      POSTGRES_PASSWORD: jhu123
+      POSTGRES_DB: project
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./shared:/home/project
+
+  airflow-jupyter:
+    build: .
+    ports:
+      - "8888:8888"
+      - "8080:8080"
+    volumes:
+      - ./shared:/home/project
+    depends_on:
+      - postgres
+    environment:
+      - AIRFLOW_HOME=/home/project/airflow
+      - AIRFLOW__CORE__DAGS_FOLDER=/home/project/airflow/dags
+    command: >
+      bash -c "
+      mkdir -p /home/project/airflow/dags &&
+      airflow db init &&
+      airflow users create -r Admin -u admin -p admin -e admin@example.com -f Admin -l User &&
+      service cron start &&
+      jupyter lab --ip=0.0.0.0 --no-browser --allow-root &&
+      chmod 0600 /home/project/.local/share/jupyter/runtime/jupyter_cookie_secret"
