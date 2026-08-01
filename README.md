@@ -2,17 +2,14 @@
 
 ---
 
-![Python](https://img.shields.io/badge/Python-3.12-blue)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-yellow)
-![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
-![Pandas](https://img.shields.io/badge/pandas-Data%20Analysis-150458)
-![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-blueviolet)
-![LIME](https://img.shields.io/badge/LIME-Explainable%20AI-success)
-![NLP](https://img.shields.io/badge/NLP-DistilBERT-informational)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626)
-![License](https://img.shields.io/badge/License-MIT-green)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Spotify API](https://img.shields.io/badge/Spotify_API-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
 
 An end-to-end data engineering pipeline that automates the collection, transformation, storage, and analysis of Spotify music data.
 
