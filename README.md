@@ -2,9 +2,17 @@
 
 ---
 
-## Topics
-
-Machine Learning • Python • Data Science • Artificial Intelligence • scikit-learn • Hugging Face Transformers • Natural Language Processing • DistilBERT • Sentiment Analysis • Evolutionary Algorithms • Hyperparameter Optimization • Decision Trees • Ensemble Learning • Explainable AI • LIME • Classification • Feature Engineering • Predictive Modeling • Jupyter Notebook • Portfolio Project
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-yellow)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
+![Pandas](https://img.shields.io/badge/pandas-Data%20Analysis-150458)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-blueviolet)
+![LIME](https://img.shields.io/badge/LIME-Explainable%20AI-success)
+![NLP](https://img.shields.io/badge/NLP-DistilBERT-informational)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 An end-to-end data engineering pipeline that automates the collection, transformation, storage, and analysis of Spotify music data.
 
