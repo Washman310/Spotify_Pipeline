@@ -1,5 +1,11 @@
 # Spotify Data Engineering Pipeline
 
+---
+
+## Topics
+
+Machine Learning • Python • Data Science • Artificial Intelligence • scikit-learn • Hugging Face Transformers • Natural Language Processing • DistilBERT • Sentiment Analysis • Evolutionary Algorithms • Hyperparameter Optimization • Decision Trees • Ensemble Learning • Explainable AI • LIME • Classification • Feature Engineering • Predictive Modeling • Jupyter Notebook • Portfolio Project
+
 An end-to-end data engineering pipeline that automates the collection, transformation, storage, and analysis of Spotify music data.
 
 This project integrates the Spotify Web API with external music datasets to build a centralized PostgreSQL database for querying and analyzing music trends. The pipeline is orchestrated using Apache Airflow, containerized with Docker, and exposed through a Flask API for downstream analytics.
